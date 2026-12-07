@@ -1,0 +1,11 @@
+{
+  "CHAT-ACTOR.Settings.OnlyRolls.Name": "Apenas rolagens",
+  "CHAT-ACTOR.Settings.OnlyRolls.Hint": "Se ativado, a imagem aparece só em mensagens com rolagens. Se desativado, aparece em qualquer mensagem falada por um ator.",
+  "CHAT-ACTOR.Settings.Source.Name": "Imagem exibida",
+  "CHAT-ACTOR.Settings.Source.Hint": "Qual imagem do ator mostrar ao lado do nome.",
+  "CHAT-ACTOR.Settings.Source.Token": "Token",
+  "CHAT-ACTOR.Settings.Source.Portrait": "Retrato do ator",
+  "CHAT-ACTOR.Settings.Size.Name": "Tamanho da imagem (px)",
+  "CHAT-ACTOR.Settings.Size.Hint": "Largura e altura da imagem no cabeçalho da mensagem.",
+  "CHAT-ACTOR.PanToToken": "Clique para centralizar no token"
+}

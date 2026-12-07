@@ -1,0 +1,11 @@
+{
+  "CHAT-ACTOR.Settings.OnlyRolls.Name": "Rolls only",
+  "CHAT-ACTOR.Settings.OnlyRolls.Hint": "If enabled, the image only appears on messages with rolls. If disabled, it appears on any message spoken by an actor.",
+  "CHAT-ACTOR.Settings.Source.Name": "Displayed image",
+  "CHAT-ACTOR.Settings.Source.Hint": "Which actor image to show next to the name.",
+  "CHAT-ACTOR.Settings.Source.Token": "Token",
+  "CHAT-ACTOR.Settings.Source.Portrait": "Actor portrait",
+  "CHAT-ACTOR.Settings.Size.Name": "Image size (px)",
+  "CHAT-ACTOR.Settings.Size.Hint": "Width and height of the image in the message header.",
+  "CHAT-ACTOR.PanToToken": "Click to pan to the token"
+}

@@ -1,0 +1,20 @@
+{
+  "id": "chat-actor",
+  "title": "Chat Actor",
+  "description": "Exibe o token do ator antes do seu nome no chat, nas mensagens de rolagem.",
+  "version": "1.0.0",
+  "authors": [{ "name": "Paulo Lima" }],
+  "url": "https://github.com/prmlimajr/chat-actor",
+  "manifest": "https://github.com/prmlimajr/chat-actor/releases/latest/download/module.json",
+  "download": "https://github.com/prmlimajr/chat-actor/releases/download/v1.0.0/module.zip",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "esmodules": ["scripts/main.js"],
+  "styles": ["styles/chat-actor.css"],
+  "languages": [
+    { "lang": "pt-BR", "name": "Português (Brasil)", "path": "lang/pt-BR.json" },
+    { "lang": "en", "name": "English", "path": "lang/en.json" }
+  ]
+}

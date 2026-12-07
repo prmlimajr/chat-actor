@@ -1,0 +1,29 @@
+.chat-message .message-header .message-sender.chat-actor-sender {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+}
+
+.chat-message .message-header .chat-actor-img {
+  flex: 0 0 var(--chat-actor-size, 32px);
+  width: var(--chat-actor-size, 32px);
+  height: var(--chat-actor-size, 32px);
+  object-fit: contain;
+  border: none;
+  border-radius: 4px;
+  margin: 0;
+}
+
+.chat-message .message-header .chat-actor-img.chat-actor-clickable {
+  cursor: pointer;
+}
+
+.chat-message .message-header .chat-actor-img.chat-actor-clickable:hover {
+  filter: drop-shadow(0 0 3px var(--color-shadow-primary, #ff6400));
+}
+
+.chat-message .message-header .chat-actor-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
